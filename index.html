@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Olivier Vanacker | Customer Ops, RevOps and Product Ops</title>
 <meta name="description" content="Olivier Vanacker. Customer operations, RevOps and product operations for startups and scale-ups. Based in Belgium, open to remote or hybrid.">
-<meta name="theme-color" content="#1e1b4b">
+<meta name="theme-color" content="#0b1220">
 <meta property="og:title" content="Olivier Vanacker">
 <meta property="og:description" content="Customer operations, RevOps and product operations for startups and scale-ups. Based in Belgium.">
 <meta property="og:url" content="https://raketlander.com">
@@ -17,11 +17,11 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
   :root {
-    --bg-base: #140f2e;
-    --ink: #f5f3ff;
-    --ink-soft: #ddd6fe;
-    --accent: #a78bfa;
-    --accent-hover: #f5f3ff;
+    --bg-base: #0a0f1c;
+    --ink: #f8fafc;
+    --ink-soft: #cbd5e1;
+    --accent: #fb923c;
+    --accent-hover: #f8fafc;
   }
 
   * {
@@ -66,15 +66,15 @@
     inset: -20%;
   }
 
-  /* slow diagonal drift between deep indigo, violet and navy */
+  /* slow diagonal drift between ink navy and slate */
   .layer-a {
     background: linear-gradient(
       115deg,
-      #1e1b4b 0%,
-      #2e1065 22%,
-      #4c1d95 42%,
-      #172554 68%,
-      #1e1b4b 100%
+      #0b1220 0%,
+      #0f1b33 22%,
+      #1e293b 42%,
+      #111827 68%,
+      #0b1220 100%
     );
     background-size: 300% 300%;
     animation: drift 26s ease-in-out infinite alternate;
@@ -83,9 +83,9 @@
   /* soft colour glows breathing at low opacity */
   .layer-b {
     background:
-      radial-gradient(42% 42% at 18% 22%, rgba(167, 139, 250, 0.13), transparent 70%),
-      radial-gradient(36% 36% at 82% 74%, rgba(56, 189, 248, 0.09), transparent 70%),
-      radial-gradient(40% 40% at 62% 12%, rgba(192, 132, 252, 0.09), transparent 70%);
+      radial-gradient(42% 42% at 18% 22%, rgba(251, 146, 60, 0.08), transparent 70%),
+      radial-gradient(36% 36% at 82% 74%, rgba(148, 163, 184, 0.08), transparent 70%),
+      radial-gradient(40% 40% at 62% 12%, rgba(100, 116, 139, 0.10), transparent 70%);
     mix-blend-mode: screen;
     animation: glow 34s ease-in-out infinite alternate;
   }
@@ -146,12 +146,12 @@
   }
 
   .glitch::before {
-    color: #67e8f9;
+    color: #fb923c;
     animation: glitch-a 7s steps(1, end) infinite;
   }
 
   .glitch::after {
-    color: #f0abfc;
+    color: #e2e8f0;
     animation: glitch-b 8.3s steps(1, end) infinite;
   }
 
